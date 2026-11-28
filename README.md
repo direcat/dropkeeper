@@ -82,7 +82,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the rules (offline guard, lint, local
 
 ## Credits and transparency
 
-DropKeeper is a functional open-source clone of [TempCat](https://voprexlabs.com/tempcat/) by Voprex Labs, and fully inspired by it. In the age of AI agents, selling small (if useful) utilities for money no longer feels like a viable model, so this one is free and open.
+DropKeeper started out inspired by [TempCat](https://voprexlabs.com/tempcat/) by Voprex Labs, which gave it the core idea of asking how long each new download should stay. It has since grown its own way, with rules, reminders, duplicate detection, history and statistics. In the age of AI agents, selling small (if useful) utilities for money no longer feels like a viable model, so this one is free and open.
 
 DropKeeper is AI-coded. That is what makes it possible for it to exist at all, for free and as open source. If that is a problem for you, that is completely fine — you don't have to use it.
 
